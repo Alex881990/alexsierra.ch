@@ -19,3 +19,7 @@ Eine einzige, selbst geschriebene HTML-Datei, ohne Framework, ohne Baukasten und
 ## Technik
 
 HTML, CSS (Custom Properties, Grid, variable Schrift „Archivo“), Vanilla JavaScript (ES5/ES2017).
+
+## Entstehung
+
+Erstellt Ende September 2026 und seither laufend erweitert. Seit Dezember 2026 versioniere ich die Seite hier.
