@@ -169,6 +169,8 @@ h2.lg{font-size:clamp(44px,7vw,88px);font-variation-settings:"wdth" 125;margin-b
 @media (max-width:760px){.ld{grid-template-columns:1fr;justify-items:center;gap:28px}}
 
 /* Kompetenzen und Ausbildung */
+#weitere .skills{margin-top:0}
+#weitere .skills a{color:var(--navy);font-weight:600}
 .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:36px}
 .skills h3,.sub{font-size:19px;margin:0 0 14px;padding-bottom:10px;border-bottom:3px solid var(--hivis);font-weight:750}
 .skills ul{list-style:none;margin:0;padding:0}
@@ -490,6 +492,7 @@ textarea.rule-text{display:block;width:100%;min-height:96px;font:inherit;font-si
     <nav aria-label="Hauptnavigation">
       <a href="#werdegang">Werdegang</a>
       <a href="#projekte">SAP Wizard</a>
+      <a href="#weitere">Projekte</a>
       <a href="#kompetenzen">Kompetenzen</a>
     </nav>
     <a class="btn" href="#kontakt">Kontakt aufnehmen</a>
@@ -552,8 +555,8 @@ textarea.rule-text{display:block;width:100%;min-height:96px;font:inherit;font-si
             <ul>
               <li>Entwicklung von Tools zur Prozessoptimierung für verschiedene Firmen</li>
               <li>Digitalisierung und Automatisierung von Abläufen</li>
-              <li>Eigene Projekte: Riftbound Deck Tracker (Chrome-Erweiterung) und Lernprojekt Onlineshop lastdraw.ch mit eigenen WordPress-Plugins</li>
-              <li class="jump"><a href="#lastdraw">Mehr zum Onlineshop</a></li>
+              <li>Eigene Projekte: Riftbound Deck Tracker (Chrome-Erweiterung), WordPress-Plugin Daily Draw und Lernprojekt Onlineshop lastdraw.ch</li>
+              <li class="jump"><a href="#weitere">Zu den Projekten</a></li>
             </ul>
           </div>
         </li>
@@ -821,10 +824,46 @@ textarea.rule-text{display:block;width:100%;min-height:96px;font:inherit;font-si
         <ul class="plain">
           <li>Onlineshop für Trading Card Games selbst aufgebaut und programmiert</li>
           <li>Zuerst auf Shopify, danach Migration zu WordPress mit WooCommerce</li>
-          <li>Mehrere eigene WordPress-Plugins in PHP</li>
+          <li>Eigenes WordPress-Plugin in PHP: tägliches Kartenspiel mit Sammlung und Duell-Modus (<a href="https://github.com/Alex881990/daily-draw" target="_blank" rel="noopener">Code auf GitHub</a>)</li>
           <li>Hosting, Domain und E-Mail bei Infomaniak eingerichtet, Entwicklung lokal mit LocalWP</li>
           <li><a href="https://lastdraw.ch" target="_blank" rel="noopener">lastdraw.ch ansehen</a></li>
         </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="weitere">
+    <div class="wrap">
+      <h2>Weitere Projekte</h2>
+      <p class="intro">Neben dem SAP Wizard entwickle ich eigene Tools, oft rund um Trading Card Games. Den Code dazu gibt es öffentlich auf GitHub.</p>
+      <div class="skills">
+        <div>
+          <h3>Riftbound Deck Tracker</h3>
+          <ul>
+            <li>Chrome-Erweiterung für das Kartenspiel Riftbound</li>
+            <li>Verfolgt beide Decks und liest gespielte Karten automatisch mit</li>
+            <li>Berechnet Ziehwahrscheinlichkeiten live</li>
+            <li><a href="https://github.com/Alex881990/Riftbound-Tracker" target="_blank" rel="noopener">Code auf GitHub</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Daily Draw</h3>
+          <ul>
+            <li>WordPress-Plugin mit täglichem Kartenspiel und Duell-Modus</li>
+            <li>Eigene REST-API, Sammlung pro Benutzer, Bestenliste</li>
+            <li>PHP 8, abgesichert mit Nonces und Prepared Statements</li>
+            <li><a href="https://github.com/Alex881990/daily-draw" target="_blank" rel="noopener">Code auf GitHub</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Bexio-Anbindung mit Datenschutz</h3>
+          <ul>
+            <li>MCP-Server in Node.js, der Claude an Bexio anbindet</li>
+            <li>Kundendaten werden vorher anonymisiert</li>
+            <li>Lokale SQLite-Zuordnung und Dashboard mit Kennzahlen</li>
+            <li><a href="https://github.com/Alex881990/bexio-mcp-anonymizer" target="_blank" rel="noopener">Code auf GitHub</a></li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>
@@ -854,11 +893,14 @@ textarea.rule-text{display:block;width:100%;min-height:96px;font:inherit;font-si
         <div>
           <h3>Technik</h3>
           <ul>
-            <li>SAP-WebGUI-Automatisierung und OData-Services</li>
-            <li>JavaScript, HTML/CSS und SQL</li>
-            <li>PHP, WordPress und WooCommerce</li>
+            <li>JavaScript, HTML/CSS und PHP 8</li>
+            <li>Node.js, REST-APIs, OAuth und MCP</li>
+            <li>SQL mit MySQL und SQLite</li>
+            <li>WordPress, WooCommerce und eigene Plugins</li>
             <li>Chrome-Erweiterungen (Manifest V3)</li>
-            <li>API-Integration mit OAuth und MCP</li>
+            <li>SAP-WebGUI-Automatisierung und OData-Services</li>
+            <li>Git, GitHub und automatisierte Tests (Vitest)</li>
+            <li>KI-gestützte Entwicklung mit Claude</li>
             <li>Q-DAS und Microsoft 365</li>
           </ul>
         </div>
@@ -897,6 +939,7 @@ textarea.rule-text{display:block;width:100%;min-height:96px;font:inherit;font-si
         <div class="row">
           <a class="btn" href="mailto:alex.sierra@hotmail.ch">E-Mail schreiben</a>
           <a class="btn ghost" href="https://www.linkedin.com/in/alex-sierra-188a6529b/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn ghost" href="https://github.com/Alex881990" target="_blank" rel="noopener">GitHub</a>
         </div>
         <p class="mail">alex.sierra@hotmail.ch</p>
       </div>
